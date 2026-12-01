@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "source": "OSD public repository (kato9292929/onchain-stock-data)",
   "conditions": [
     {
@@ -38,24 +38,6 @@
           "issuer": "xStocks (Backed / Kraken)"
         }
       ]
-    },
-    {
-      "id": "ext:ext_9e52b69b",
-      "kind": "ext",
-      "population": "Physical AI（外部 catalyst）",
-      "ticker": "593A",
-      "company_name": "ティアフォー",
-      "week_of": null,
-      "success_condition": "別軸として、2026年11月頃の2026年9月期通期決算で売上高84.84億円の会社計画を達成するか",
-      "fail_direction": "2026年9月期通期決算で売上高84.84億円の会社計画に未達",
-      "target_date": "2026-11-30",
-      "target_date_source": "article（estimated）",
-      "target_date_confirmed": null,
-      "catalyst_type": "event",
-      "source": "series:physical-ai#2",
-      "deadline": "2026-11-30",
-      "date_verified": false,
-      "mints": []
     },
     {
       "id": "ext:ext_2ffca3f9",
@@ -1276,40 +1258,6 @@
           "mint": "kTMQKHhnWPTvZsfiZfcdeHdG6dMgZV27wXSiC3Yondo",
           "symbol": "HIVEon",
           "issuer": "Ondo Global Markets"
-        }
-      ]
-    },
-    {
-      "id": "ext:ext_b4b7742a",
-      "kind": "ext",
-      "population": "Physical AI（外部 catalyst）",
-      "ticker": "WYFI",
-      "company_name": "WhiteFiber",
-      "week_of": null,
-      "success_condition": "Baseten 向けサービスが11月に開始",
-      "fail_direction": null,
-      "target_date": "2026-11-30",
-      "target_date_source": "article（confirmed）",
-      "target_date_confirmed": null,
-      "catalyst_type": "fixed_date",
-      "source": "theme:neocloud-us",
-      "deadline": "2026-11-30",
-      "date_verified": false,
-      "mints": [
-        {
-          "mint": "WYFbpGaP3Kob3ffafjC5WPnqUKiZ5qECBmjTedLbh1L",
-          "symbol": "WYFI.US",
-          "issuer": "Backpack Securities"
-        },
-        {
-          "mint": "jtnRMv1U3bJHQCsi47E6Lf8Nzkaqsisef7SkHBgondo",
-          "symbol": "WYFIon",
-          "issuer": "Ondo Global Markets"
-        },
-        {
-          "mint": "XsLkMYrJVUPJv23tH3PB167BV6kpdubPe5F3KfVvSFN",
-          "symbol": "WYFIx",
-          "issuer": "xStocks (Backed / Kraken)"
         }
       ]
     },
