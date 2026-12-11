@@ -1,44 +1,7 @@
 {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "source": "OSD public repository (kato9292929/onchain-stock-data)",
   "conditions": [
-    {
-      "id": "us:2026-09-21:COST",
-      "kind": "us",
-      "population": "US Weekly Selection",
-      "ticker": "COST",
-      "company_name": "Costco Wholesale Corp",
-      "week_of": "2026-09-21",
-      "success_condition": "12月上旬のFY27Q1決算で既存店売上成長率+6%超が確認されれば当たり",
-      "fail_direction": null,
-      "target_date": "2026-12-10",
-      "target_date_source": "verified",
-      "target_date_confirmed": null,
-      "target_date_confirmed_source": "https://investor.costco.com/events-and-presentations/events/event-details/2026/Q1-2027-Earnings-Call/default.aspx",
-      "target_date_checked_at": "2026-10-28",
-      "thesis": "12月上旬のFY27Q1決算で既存店売上成長率+6%超が確認されれば当たり",
-      "condition_source": "thesis",
-      "deadline": "2026-12-10",
-      "date_verified": true,
-      "catalyst_type": null,
-      "mints": [
-        {
-          "mint": "CZEB3WNZuF2Yz1z2H81RcCk8T7fsw82KB33zqamASVsg",
-          "symbol": "COST.US",
-          "issuer": "Backpack Securities"
-        },
-        {
-          "mint": "6btaz134wjHkR8sqhAYrtSM6tavftfxnRvnyMd8ondo",
-          "symbol": "COSTon",
-          "issuer": "Ondo Global Markets"
-        },
-        {
-          "mint": "XsiRaD8qZm1P3KViowDYFS8rZ8BYT2g7ZEeyztthRye",
-          "symbol": "COSTx",
-          "issuer": "xStocks (Backed / Kraken)"
-        }
-      ]
-    },
     {
       "id": "ext:ext_2ffca3f9",
       "kind": "ext",
@@ -3179,40 +3142,6 @@
         {
           "mint": "Xs5UJzmCRQ8DWZjskExdSQDnbE6iLkRu2jjrRAB1JSU",
           "symbol": "ACNx",
-          "issuer": "xStocks (Backed / Kraken)"
-        }
-      ]
-    },
-    {
-      "id": "ext:ext_b2b2863a",
-      "kind": "ext",
-      "population": "Physical AI（外部 catalyst）",
-      "ticker": "ADBE",
-      "company_name": "Adobe Inc.",
-      "week_of": null,
-      "success_condition": "Q4 FY2026 Revenue >= 6,800 USD mn (quarter ending 2026-11-27)",
-      "fail_direction": null,
-      "target_date": "2026-12-10",
-      "target_date_source": "article（estimated）",
-      "target_date_confirmed": null,
-      "catalyst_type": "earnings",
-      "source": "research:stocks-us",
-      "deadline": "2026-12-10",
-      "date_verified": false,
-      "mints": [
-        {
-          "mint": "ADBEwXnAgdFVj42y3ZCBouUjZ133875hVrbdQGpQfRCk",
-          "symbol": "ADBE.US",
-          "issuer": "Backpack Securities"
-        },
-        {
-          "mint": "12Rh6JhfW4X5fKP16bbUdb4pcVCKDHFB48x8GG33ondo",
-          "symbol": "ADBEon",
-          "issuer": "Ondo Global Markets"
-        },
-        {
-          "mint": "XsDZMGEU8zadWFCkTtPBoPWYcUX3JHVmghnwf2Mve2q",
-          "symbol": "ADBEx",
           "issuer": "xStocks (Backed / Kraken)"
         }
       ]
