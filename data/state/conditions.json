@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "source": "OSD public repository (kato9292929/onchain-stock-data)",
   "conditions": [
     {
@@ -3109,40 +3109,6 @@
           "mint": "nkbH2doD7nU4CkKVwzmd6UV4d2AaGy24NHzsh6tondo",
           "symbol": "ACMRon",
           "issuer": "Ondo Global Markets"
-        }
-      ]
-    },
-    {
-      "id": "ext:ext_6e14cbdf",
-      "kind": "ext",
-      "population": "Physical AI（外部 catalyst）",
-      "ticker": "ACN",
-      "company_name": "Accenture plc",
-      "week_of": null,
-      "success_condition": "Q1 FY2027 Revenue >= 18,950 USD mn (quarter ending 2026-11-30)",
-      "fail_direction": null,
-      "target_date": "2026-12-17",
-      "target_date_source": "article（estimated）",
-      "target_date_confirmed": null,
-      "catalyst_type": "earnings",
-      "source": "research:stocks-us",
-      "deadline": "2026-12-17",
-      "date_verified": false,
-      "mints": [
-        {
-          "mint": "ACNiE9t6PQb38U5ETeUHiHKFc6bj1zjoDqLVvtqhjhPa",
-          "symbol": "ACN.US",
-          "issuer": "Backpack Securities"
-        },
-        {
-          "mint": "12LxMMJYVSf4LoeqjFE47BQQNRciaH9E3nbDfjH4ondo",
-          "symbol": "ACNon",
-          "issuer": "Ondo Global Markets"
-        },
-        {
-          "mint": "Xs5UJzmCRQ8DWZjskExdSQDnbE6iLkRu2jjrRAB1JSU",
-          "symbol": "ACNx",
-          "issuer": "xStocks (Backed / Kraken)"
         }
       ]
     },
